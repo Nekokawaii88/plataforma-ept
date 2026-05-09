@@ -1,0 +1,22 @@
+
+<link rel="stylesheet" href="/static/style.css">
+<div class="container">
+<h2>Panel Docente</h2>
+<table>
+<tr>
+<th>Estudiante</th>
+<th>Grado</th>
+<th>Título</th>
+<th>Archivo</th>
+</tr>
+{% for e in evidencias %}
+<tr>
+<td>{{e[1]}}</td>
+<td>{{e[2]}}</td>
+<td>{{e[3]}}</td>
+<td>{{e[4]}}</td>
+</tr>
+{% endfor %}
+</table>
+<a href='/logout'>Cerrar sesión</a>
+</div>
